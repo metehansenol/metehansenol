@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/bosphorus.svg" width="600" alt="ASCII art of a Bosphorus sunset: suspension bridge, seagulls and a calm sea. Caption: staff backend engineer at Toptal, agent wrangler, Istanbul.">
+  <img src="assets/bosphorus.svg" width="100%" alt="ASCII art of a Bosphorus sunset: suspension bridge, seagulls and a calm sea. Caption: staff backend engineer at Toptal, agent wrangler, Istanbul.">
 </p>
 
 Hi, I'm Metehan. I build the backend of a stablecoin payments platform at [Toptal](https://www.toptal.com/resume/metehan-senol).
 Coding agents do a good share of the typing; I build the gates that make their work safe to run with real money.
 
 <p align="center">
-  <img src="assets/robot.svg" width="600" alt="ASCII robot with a seagull on its antenna. Role: staff backend engineer, agentic flavor, at Toptal, from Istanbul. Uptime: 14+ years. Code: TypeScript, Node.js, NestJS, GraphQL. Data: PostgreSQL, MySQL. Infra: AWS, Kubernetes, Docker, Terraform. Rules: agents get a harness, not a blank check; workflows resume where they stopped; money paths fail closed. Loop: ticket, plan, act, verify, review, human, ship it.">
+  <img src="assets/robot.svg" width="100%" alt="ASCII robot with a seagull on its antenna. Role: staff backend engineer, agentic flavor, at Toptal, from Istanbul. Uptime: 14+ years. Code: TypeScript, Node.js, NestJS, GraphQL. Data: PostgreSQL, MySQL. Infra: AWS, Kubernetes, Docker, Terraform. Rules: agents get a harness, not a blank check; workflows resume where they stopped; money paths fail closed. Loop: ticket, plan, act, verify, review, human, ship it.">
 </p>
 
 <details>
