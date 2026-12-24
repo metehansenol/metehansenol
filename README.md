@@ -1,22 +1,30 @@
 ```text
-    __  _______________________  _____    _   __
-   /  |/  / ____/_  __/ ____/ / / /   |  / | / /
-  / /|_/ / __/   / / / __/ / /_/ / /| | /  |/ /
- / /  / / /___  / / / /___/ __  / ___ |/ /|  /
-/_/  /_/_____/ /_/ /_____/_/ /_/_/  |_/_/ |_/
-
-   >> staff backend engineer . agent wrangler . istanbul <<
+    *              .                 +                 _.._       .
+           .                *                 .      .' .-'`
+   .                +                   .            |  (           *
+      |                   |   .  ~v~           *     '. '-._
+  *   ^                   ^           .                `-..-'      .
+     /_\        _        /_\   *        ~v~   .
+     | |      _(_)_      | |        |\          /|\          /| ~v~
+     | |   .-'     '-.   | |        | '.      .' | '.      .' |
+     | |  /   _   _   \  | |        |   '-..-'   |   '-..-'   |
+     | | |   | | | |   | | |   =====|============|============|=====
+____________________________________|            |            |_________
+~  ~~   ~ ~~~  ~   ~~ ~        _|_       ~~~  ~ ~~   ~  ~~~ ~  ~~  ~ ~~
+  ~~ ~    ~   ~~~ ~   ~~     __|_|__     ~ ~~~   ~~  ~   ~ ~~   ~~  ~
+ ~    ~~~ ~  ~~    ~ ~~~     \_____/  ~~ ~~   ~   ~~~ ~ ~~   ~  ~~ ~
+      >> staff backend engineer . agent wrangler . istanbul <<
 ```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
   <img src="assets/terminal-light.svg" width="720"
-       alt="Terminal: whoami prints metehan, staff backend engineer at Toptal. Focus: agentic systems, payments, durable workflows. Uptime: 14+ years.">
+       alt="Terminal: whoami prints staff backend engineer at Toptal. Focus: agentic systems, payments, durable workflows. Uptime: 14+ years.">
 </picture>
 
 ```text
-       \  /         metehan@github
-      .-''-.        --------------
+       \  /         agent-wrangler@istanbul
+      .-''-.        -----------------------
      | o  o |       role     Staff Backend Engineer, agentic flavor
      |  __  |       at       Toptal
      '-.__.-'       base     Istanbul, working remote
@@ -35,21 +43,21 @@ share of the typing. My job is to make sure what they ship is safe to run with r
 ## The loop
 
 ```text
-             +--------+       +-------+       +----------+
+             .--------.       .-------.       .----------.
   ticket --->|  PLAN  |------>|  ACT  |------>|  VERIFY  |
-             +--------+       +-------+       +----------+
+             '--------'       '-------'       '----------'
                  ^                                 |
                  |    "nope, try again"            v
-                 |                            +----------+
-                 +----------------------------|  REVIEW  |
-                                              +----------+
+                 |                            .----------.
+                 '----------------------------|  REVIEW  |
+                                              '----------'
                                                    |
                                                    v
-                                              +----------+
+                                              .----------.
                               o               |   GATE   |
                              /|\  ----------->|  human   |-----> ship it
                              / \              |  says ok |
-                                              +----------+
+                                              '----------'
 
   agents do the typing. gates decide what ships.
 ```
@@ -116,7 +124,7 @@ share of the typing. My job is to make sure what they ship is safe to run with r
 |  the tests are green and the tea is hot.  +-----+  |
 |                                                    |
 |  to:   you, kind visitor                           |
-|  from: metehan                                     |
+|  from: your friendly agent wrangler                |
 +----------------------------------------------------+
 ```
 
