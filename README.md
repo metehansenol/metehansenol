@@ -5,23 +5,14 @@
 Hi, I'm Metehan. I build the backend of a stablecoin payments platform at [Toptal](https://www.toptal.com/resume/metehan-senol).
 Coding agents do a good share of the typing; I build the gates that make their work safe to run with real money.
 
-```text
-      \  /        role    staff backend engineer, agentic flavor
-     .-''-.       uptime  14+ years, still shipping
-    | o  o |      code    TypeScript, Node.js, NestJS, GraphQL
-    |  __  |      data    PostgreSQL, MySQL
-    '-.__.-'      infra   AWS, Kubernetes, Docker, Terraform
-   /|[====]|\     rules   agents get a harness, not a blank check
-  (_| beep |_)            workflows resume where they stopped
-    |______|              money paths fail closed
+<p align="center">
+  <img src="assets/robot.svg" width="600" alt="ASCII robot with a seagull on its antenna. Role: staff backend engineer, agentic flavor, at Toptal, from Istanbul. Uptime: 14+ years. Code: TypeScript, Node.js, NestJS, GraphQL. Data: PostgreSQL, MySQL. Infra: AWS, Kubernetes, Docker, Terraform. Rules: agents get a harness, not a blank check; workflows resume where they stopped; money paths fail closed. Loop: ticket, plan, act, verify, review, human, ship it.">
+</p>
 
-             .--------------- nope, try again ---------------.
-             v                                               |
-  ticket --> PLAN ------> ACT ------> VERIFY ------> REVIEW -+-> HUMAN --> ship it
-```
+<details>
+<summary><code>git log --graph career</code></summary>
 
 ```text
-$ git log --graph career
 * 2025-now   (HEAD -> main) Toptal: stablecoin payments, agents on the team
 |\
 | * 2024-26  GlitchD Labs: web3 infrastructure, rollups on demand
@@ -35,6 +26,8 @@ $ git log --graph career
 * 2011-16    software trainer, then .NET developer
 * 2009-13    (tag: v0.1) Sakarya University: computer engineering
 ```
+
+</details>
 
 **Public bits:** [barets](https://github.com/metehansenol/barets) · [create-test-file](https://github.com/metehansenol/create-test-file) · [e2e-testing-with-nestjs](https://github.com/metehansenol/e2e-testing-with-nestjs) · [terraform-get-started-aws](https://github.com/metehansenol/terraform-get-started-aws) · [todo-api](https://github.com/metehansenol/todo-api-with-node-express) and its [article](https://medium.com/@metehansenol/creating-a-restful-web-api-with-node-js-and-express-js-from-scratch-9ba6e21d58b9)
 
