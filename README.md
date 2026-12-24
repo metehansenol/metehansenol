@@ -1,4 +1,6 @@
-<img src="assets/bosphorus.svg" width="100%" alt="ASCII art of a Bosphorus sunset: suspension bridge, skyline, seagulls and a calm sea. Caption: staff backend engineer at Toptal, agent wrangler, Istanbul.">
+<p align="center">
+  <img src="assets/bosphorus.svg" width="600" alt="ASCII art of a Bosphorus sunset: suspension bridge, seagulls and a calm sea. Caption: staff backend engineer at Toptal, agent wrangler, Istanbul.">
+</p>
 
 Hi, I'm Metehan. I build the backend of a stablecoin payments platform at [Toptal](https://www.toptal.com/resume/metehan-senol).
 Coding agents do a good share of the typing; I build the gates that make their work safe to run with real money.
